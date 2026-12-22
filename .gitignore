@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.csv
+esp32/wifi_config.py
+src/config.py
+video/*.mp4
